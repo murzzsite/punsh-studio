@@ -1,0 +1,7 @@
+User-agent: *
+Allow: /
+Disallow: /report/
+Disallow: /cards.html
+Disallow: /reviews.html
+
+Sitemap: https://xn----jtbjrjjfn0c7d.xn--e1agnhhem5b2d.xn--p1ai/sitemap.xml
