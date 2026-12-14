@@ -1,0 +1,31 @@
+{
+  "siteName": "Punsh Studio",
+  "siteUrl": "https://murzzsite.github.io/punsh-studio",
+  "lang": "ru",
+  "repo": "murzzsite/punsh-studio",
+  "ref": "LGKYQLXNPA",
+  "workerUrl": "https://lead-relay.leestygpt.workers.dev",
+  "blogTitle": "Блог",
+  "blogDescription": "Статьи о сайтах для книг, сайтах-подарках и лендингах",
+  "homeTitle": "Полезные статьи",
+  "author": {
+    "name": "Анастасия, Punsh Studio",
+    "jobTitle": "",
+    "type": "Person"
+  },
+  "ctaTitle": "Есть идея для сайта?",
+  "ctaText": "Расскажите, для кого нужен проект и что вы хотите создать. Для первого сообщения достаточно задумки.",
+  "ctaButton": "Рассказать об идее",
+  "ctaUrl": "/#contact",
+  "disclaimer": "",
+  "telegramNotify": false,
+  "cadenceDays": 7,
+  "homeLatest": 3,
+  "staticPages": [
+    "/"
+  ],
+  "indexNowKey": "",
+  "previewSecret": "8c5eda3865db5b97",
+  "theme": {},
+  "noindex": true
+}

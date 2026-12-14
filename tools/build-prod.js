@@ -4,7 +4,7 @@
 const fs = require('fs'), path = require('path'), cp = require('child_process');
 const root = path.resolve(__dirname, '..');
 const out = path.join(root, 'dist');
-const skip = new Set(['.git', '.gitignore', 'tools', 'dist', 'release', 'README.md', 'robots.txt']);
+const skip = new Set(['.git', '.gitignore', 'tools', 'dist', 'articles', 'blog.config.json', 'release', 'README.md', 'robots.txt']);
 fs.rmSync(out, { recursive: true, force: true });
 (function copy(src, dst) {
   fs.mkdirSync(dst, { recursive: true });

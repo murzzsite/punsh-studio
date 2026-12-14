@@ -1,0 +1,32 @@
+{
+  "site": "https://murzzsite.github.io/punsh-studio",
+  "updated": "2026-12-14",
+  "awaiting": [
+    {
+      "slug": "chto-podgotovit-dlya-lendinga",
+      "path": "articles/chto-podgotovit-dlya-lendinga.md",
+      "title": "Лендинг для услуги или продукта: что подготовить до заказа",
+      "description": "Какие материалы нужны для лендинга услуги или продукта: аудитория, предложение, ответы на вопросы и путь заявки. Простой список до начала работы.",
+      "reading_time": "5 мин чтения",
+      "preview_url": "https://murzzsite.github.io/punsh-studio/blog/preview/433fe3aba817/chto-podgotovit-dlya-lendinga/"
+    },
+    {
+      "slug": "chto-razmestit-na-sayte-knigi",
+      "path": "articles/chto-razmestit-na-sayte-knigi.md",
+      "title": "Сайт для книги: какие разделы нужны автору",
+      "description": "Какие разделы нужны сайту книги или цикла: герои, атмосфера, отрывок и ссылки на чтение. Что подготовить автору и чего на странице лучше не делать.",
+      "reading_time": "5 мин чтения",
+      "preview_url": "https://murzzsite.github.io/punsh-studio/blog/preview/1dcb1c73b6d2/chto-razmestit-na-sayte-knigi/"
+    },
+    {
+      "slug": "sayt-v-podarok-blizkomu-cheloveku",
+      "path": "articles/sayt-v-podarok-blizkomu-cheloveku.md",
+      "title": "Сайт в подарок: как собрать историю для одного человека",
+      "description": "Как превратить фотографии и общие воспоминания в сайт-подарок на день рождения или годовщину: что положить внутрь, что подготовить и когда начинать.",
+      "reading_time": "4 мин чтения",
+      "preview_url": "https://murzzsite.github.io/punsh-studio/blog/preview/7081921daee1/sayt-v-podarok-blizkomu-cheloveku/"
+    }
+  ],
+  "scheduled": [],
+  "published": []
+}
